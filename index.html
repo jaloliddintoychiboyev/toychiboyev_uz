@@ -30,7 +30,7 @@
   "alternateName": ["Toychiboyev Jaloliddin", "Jaloliddin Toychiboyev"],
   "url": "https://toychiboyev.uz/",
   "image": "https://toychiboyev.uz/photo.webp",
-  "jobTitle": "Radio Network Optimization Engineer",
+  "jobTitle": "Radio Network Planning and Optimization Engineer",
   "worksFor": {"@type": "Organization", "name": "ZTE Investment"},
   "alumniOf": [
     {"@type": "CollegeOrUniversity", "name": "New Uzbekistan University"},
@@ -234,7 +234,7 @@
       <h1>Jaloliddin To'ychiboyev</h1>
       <p class="tag">Interpretable machine learning for communication networks</p>
       <p class="aff">
-        <b>RNPO Engineer</b>, ZTE Investment &nbsp;·&nbsp; Tashkent, Uzbekistan<br>
+        <b>Radio Network Planning &amp; Optimization Engineer</b>, ZTE Investment &nbsp;·&nbsp; Tashkent, Uzbekistan<br>
         <b>MSc student</b>, AI &amp; Machine Learning, New Uzbekistan University
       </p>
       <div class="btns">
@@ -295,14 +295,17 @@
         <h3>Explainable ML for Cellular Network Degradation</h3>
         <p class="venue">Independent research project with M. Sadikov (TUIT)</p>
         <p class="desc">
-          A model that predicts, ten seconds ahead, when an LTE user's downlink throughput
-          will drop below 1&nbsp;Mbps — and explains which signal measurements drive each warning,
-          so the prediction is actionable for a network engineer.
+          In live radio networks, engineers usually catch performance degradation only after users feel it,
+          and often fix it manually. This project predicts it from the data the network already produces —
+          early enough to act. The task: predict, ten seconds ahead, when an LTE user's downlink throughput
+          will drop below 1&nbsp;Mbps, and explain each warning in terms of the signal measurements driving it,
+          so a network engineer can act on it. The problem grew out of my own radio-network optimization work.
         </p>
         <ul class="det">
-          <li>Public 4G dataset (~174,000 one-second records across two Irish networks)</li>
-          <li>Compared logistic regression, random forest, and XGBoost against a rule-based baseline using recording-split cross-validation (best ROC-AUC 0.83)</li>
-          <li>Feature-importance analysis linking predictions to cell load and interference; manuscript in preparation</li>
+          <li><b>Data.</b> Public 4G traces — about 174,000 one-second records across two Irish mobile networks. No employer data used; the dataset is deliberately public so the method can be shared and reproduced.</li>
+          <li><b>Models.</b> Compared logistic regression, random forest, and XGBoost against a rule-based baseline, with recording-split cross-validation. Best ROC-AUC 0.83.</li>
+          <li><b>Explanations.</b> SHAP feature-importance analysis. Cell load and interference emerge as the main drivers of the warnings.</li>
+          <li><b>Status.</b> Manuscript in preparation.</li>
         </ul>
         <div class="stack"><span>Python</span><span>XGBoost</span><span>scikit-learn</span><span>SHAP</span><span>Pandas</span></div>
       </div>
@@ -315,10 +318,14 @@
         <h3>Data Transmission &amp; Reception in 10G-PON</h3>
         <p class="venue">Advised by A. O. Rakhimov (TUIT) · 90/100</p>
         <p class="desc">
-          Modeled a 10G-PON passive optical network with a mathematical analysis of bandwidth
-          distribution and transmission delay, and a MATLAB simulation of upstream and
-          downstream transmission.
+          Chose an optical-networks topic for the thesis to keep it independent of my work on live mobile networks.
+          Modeled a 10G-PON passive optical network — 1:32 split, 20&nbsp;km reach, 10&nbsp;/&nbsp;2.5&nbsp;Gbit/s down / up,
+          8–64 ONUs, ≈ 78&nbsp;Mbit/s per user — combining a mathematical analysis of bandwidth distribution
+          and transmission delay with a MATLAB simulation of upstream and downstream transmission.
         </p>
+        <ul class="det">
+          <li><b>Finding.</b> The upstream is the bottleneck. A fixed share of bandwidth is not efficient — it can be improved by learning traffic patterns with machine learning, which connects back to my current ML direction.</li>
+        </ul>
         <div class="stack"><span>MATLAB</span><span>Optical Networks</span><span>PON</span></div>
       </div>
 
@@ -328,10 +335,11 @@
           <span class="date">2026</span>
         </div>
         <h3>Cloud Deployment of AI Agents</h3>
-        <p class="venue">Cloud Computing (CS660), NewUU</p>
+        <p class="venue">Cloud Computing (CS660), NewUU · supervised by Prof. Tariq Assadullah</p>
         <p class="desc">
-          A study of where a tool-calling AI agent's control loop should run — serverless,
+          A two-person study of where a tool-calling AI agent's control loop should run — serverless,
           container, or virtual machine — comparing cost, latency, and recovery from failure.
+          Ongoing; final comparison numbers pending.
         </p>
         <div class="stack"><span>Cloud</span><span>Serverless</span><span>Containers</span></div>
       </div>
@@ -378,11 +386,11 @@
     <div class="exp reveal">
       <div class="when">Aug 2026 – present</div>
       <div>
-        <div class="role">RNPO Engineer</div>
-        <div class="org">ZTE Investment — Customer: Uztelecom</div>
+        <div class="role">Radio Network Planning &amp; Optimization Engineer</div>
+        <div class="org">ZTE Investment — Customer: Uztelecom · Position: Network Planning &amp; Optimization · Wireless Network Planning · FDD-LTE</div>
         <ul>
           <li>Day- and night-time network optimization: call-drop reduction, inter-layer and load balancing, TCP congestion handling, software upgrades, and KPI monitoring.</li>
-          <li>Configure 2G GSM sites, verify neighbor relations, and improve 2G performance; working knowledge of 5G.</li>
+          <li>Work across 2G, 3G, 4G, and 5G — both FDD and TDD — with priority on 2G: configure GSM sites, verify neighbor relations, and improve 2G KPIs.</li>
           <li>Analyze coverage with the ZTE NGI tool and resolve issues in coordination with the customer.</li>
         </ul>
       </div>
@@ -422,14 +430,16 @@
           <div class="yr">2026 – 2027</div>
           <div>
             <h4>New Uzbekistan University</h4>
-            <p>M.Sc., Artificial Intelligence &amp; Machine Learning · full state grant</p>
+            <p>M.Sc., Artificial Intelligence &amp; Machine Learning · one-year program, 63 ECTS, taught in English · full state grant</p>
+            <p>Coursework: Algorithm Design Techniques, Artificial Intelligence, Machine Learning, Deep Learning, Mathematical Foundations of Machine Learning, a graduate CS elective, and a Master Project.</p>
           </div>
         </div>
         <div class="edu">
           <div class="yr">2022 – 2026</div>
           <div>
             <h4>Tashkent University of Information Technologies</h4>
-            <p>B.Sc., Telecommunication Technologies · GPA 4.48/5.0 · full state scholarship</p>
+            <p>B.Sc., Telecommunication Technologies · taught in English · GPA 4.48/5.0 · full state scholarship</p>
+            <p>Diploma thesis: <i>Data Transmission &amp; Reception in 10G-PON</i> — 90/100.</p>
           </div>
         </div>
 
@@ -520,7 +530,8 @@
       <div class="skillcat">
         <h4>Language</h4>
         <div class="stack">
-          <span>IELTS Academic — Band 8.0 overall</span>
+          <span>IELTS Academic — Band 7.0</span>
+          <span>IELTS Academic — Band 8.0</span>
         </div>
       </div>
 
