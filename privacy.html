@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · Jaloliddin To'ychiboyev</title>
+<meta name="description" content="Privacy information for toychiboyev.uz — what this site collects, and what it does not.">
+<link rel="canonical" href="https://toychiboyev.uz/privacy.html">
+<link rel="icon" type="image/webp" href="/photo.webp">
+<meta name="robots" content="noindex,follow">
+<style>
+  :root{
+    --bg:#ffffff; --fg:#13161c; --muted:#5e6672; --soft:#8a929e;
+    --line:#e8eaee; --card:#ffffff; --chip:#f1f4f8;
+    --accent:#1f6feb; --accent-ink:#0f4ea8;
+    --maxw:720px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0e1116; --fg:#e8ebf0; --muted:#9aa3b2; --soft:#6b7484;
+           --line:#20262f; --card:#141922; --chip:#1a212b;
+           --accent:#4c8dff; --accent-ink:#9cc2ff; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);
+    font:16px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Inter,sans-serif;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline;text-underline-offset:3px}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:56px 24px 72px}
+  h1{font-size:28px;margin:0 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--muted);margin:0 0 32px;font-size:16px}
+  h2{font-size:17px;margin:28px 0 8px;color:var(--fg);letter-spacing:-.005em}
+  p{margin:0 0 12px}
+  .card{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:16px 0}
+  .card .k{color:var(--muted);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+  .card .v{font-size:17px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;word-break:break-all}
+  .note{font-size:14px;color:var(--muted);margin-top:8px}
+  .back{display:inline-block;margin-top:36px;color:var(--muted);font-size:15px}
+  .back:hover{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Privacy</h1>
+  <p class="sub">What this website collects, and what it does not.</p>
+
+  <p>This site is a personal research portfolio. It is a single static HTML page served by Vercel — there is no application code, no database, and no server that belongs to the site owner.</p>
+
+  <h2>Cookies and trackers</h2>
+  <p>This site sets no cookies and uses no analytics (Google Analytics, Plausible, Fathom, and the like). It loads no third-party advertising scripts and no cross-site trackers. Your browser receives one HTML page, one photo, and nothing else.</p>
+
+  <h2>What your browser sends anyway</h2>
+  <p>Every request any browser makes to any website carries some standard information: your IP address, the page you asked for, your approximate browser and operating system (User-Agent), and the site that referred you (Referer). This is how HTTP works — the site owner did not add it.</p>
+  <p>Vercel, the hosting provider, keeps short generic access logs of this information so that the site keeps running and so that abuse can be blocked. The owner of this site does not routinely access those logs.</p>
+
+  <h2>What your browser is sending right now</h2>
+  <div class="card">
+    <div class="k">Your IP address</div>
+    <div class="v" id="ip">loading…</div>
+  </div>
+  <p class="note">The IP above is fetched by your browser from a public third-party service (<a href="https://api.ipify.org">api.ipify.org</a>) only so this page can show you what your browser is sending. It is not stored by this site, and the lookup happens only when you open this page.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this page: <a href="mailto:jaloliddintoychiboyev5@gmail.com">jaloliddintoychiboyev5@gmail.com</a>.</p>
+
+  <a class="back" href="/">← Back to the portfolio</a>
+</div>
+<script>
+  fetch('https://api.ipify.org?format=json')
+    .then(r => r.json())
+    .then(d => { document.getElementById('ip').textContent = d.ip || 'unavailable'; })
+    .catch(() => { document.getElementById('ip').textContent = 'unavailable (your browser blocked the lookup)'; });
+</script>
+</body>
+</html>

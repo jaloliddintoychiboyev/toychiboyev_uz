@@ -188,6 +188,10 @@
   .edu p{margin:2px 0 0;font-size:14px;color:var(--muted)}
   .skillcat{margin-bottom:16px}
   .skillcat h4{margin:0 0 8px;font-size:13.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+  .cert-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px 40px}
+  @media(max-width:760px){.cert-grid{grid-template-columns:1fr;gap:18px}}
+  .stack a{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--accent) 45%,transparent);text-underline-offset:2px}
+  .stack a:hover{color:var(--accent-ink);text-decoration-color:var(--accent)}
   .certs{margin-top:8px}
   .certs li{font-size:14.5px;color:var(--muted);margin:6px 0;list-style:none;padding-left:20px;position:relative}
   .certs li::before{content:"✓";position:absolute;left:0;color:var(--accent-2);font-weight:700}
@@ -218,6 +222,7 @@
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -428,15 +433,6 @@
           </div>
         </div>
 
-        <div class="certs" style="margin-top:22px">
-          <h4 style="font-size:13.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin:0 0 10px">Certifications</h4>
-          <ul>
-            <li>Microsoft Azure AI Fundamentals</li>
-            <li>Google Data Analytics &amp; IT Automation with Python</li>
-            <li>Cisco CCNP Enterprise ENCOR (coursework)</li>
-            <li>Huawei HCIA-Datacom (exam scheduled)</li>
-          </ul>
-        </div>
       </div>
 
       <div class="reveal">
@@ -461,13 +457,80 @@
   </div>
 </section>
 
+<section id="certifications">
+  <div class="wrap">
+    <h2 class="sec reveal">Certifications &amp; Training</h2>
+    <div class="cert-grid reveal">
+
+      <div class="skillcat">
+        <h4>Networks</h4>
+        <div class="stack">
+          <span>CCNA Foundations</span>
+          <span>CCNA Intermediate · Switching, VLANs &amp; Routing</span>
+          <span>CCNA Advanced · WAN, Security, Services</span>
+          <span>CCNA Expert · Automation, Cloud, Emerging Tech</span>
+          <span><a href="https://www.coursera.org/specializations/packt-cisco-ccnp-enterprise-encor-350-401">Cisco CCNP Enterprise ENCOR 350-401</a> · 3 / 3</span>
+          <span>Huawei HCIA-Datacom V1.0 · exam scheduled</span>
+          <span>Huawei HCIA-AI V4.0</span>
+        </div>
+      </div>
+
+      <div class="skillcat">
+        <h4>Cloud</h4>
+        <div class="stack">
+          <span>Microsoft Azure AI Fundamentals</span>
+          <span><a href="https://www.coursera.org/specializations/aws-cloud-solutions-architect">AWS Cloud Solutions Architect</a> · in progress · 2 / 4</span>
+        </div>
+      </div>
+
+      <div class="skillcat">
+        <h4>AI &amp; Machine Learning</h4>
+        <div class="stack">
+          <span>IBM Machine Learning with Python</span>
+          <span>IBM Introduction to Artificial Intelligence</span>
+          <span>IBM AI Developer · in progress · 8 / 10</span>
+          <span>IBM AI Engineering · in progress</span>
+          <span>Deep Learning Specialization · in progress</span>
+          <span>5 Million AI Leaders — Uzbekistan initiative</span>
+        </div>
+      </div>
+
+      <div class="skillcat">
+        <h4>Data &amp; Automation</h4>
+        <div class="stack">
+          <span>Google Data Analytics Professional Certificate · 9 / 9</span>
+          <span>Google IT Automation with Python · 7 / 7</span>
+        </div>
+      </div>
+
+      <div class="skillcat">
+        <h4>Security</h4>
+        <div class="stack">
+          <span>Google Cybersecurity Professional Certificate · in progress · 4 / 9</span>
+        </div>
+      </div>
+
+      <div class="skillcat">
+        <h4>Industry Training</h4>
+        <div class="stack">
+          <span>ZTE — Power of a New Generation</span>
+        </div>
+      </div>
+
+      <div class="skillcat">
+        <h4>Language</h4>
+        <div class="stack">
+          <span>IELTS Academic — Band 8.0 overall</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <section id="contact">
   <div class="wrap">
     <h2 class="sec reveal">Contact</h2>
-    <p class="contact-intro reveal">
-      I'm applying for PhD study in machine learning for communication and networked systems.
-      I'm glad to talk about research, collaboration, or the work on this page.
-    </p>
     <div class="cgrid reveal">
       <a href="mailto:jaloliddintoychiboyev5@gmail.com">✉ jaloliddintoychiboyev5@gmail.com</a>
       <a href="https://www.linkedin.com/in/jaloliddintoychiboyev/">in LinkedIn</a>
@@ -479,7 +542,7 @@
 </section>
 
 <footer class="ft">
-  © <span id="y"></span> Jaloliddin To'ychiboyev · Tashkent, Uzbekistan · <span style="opacity:.7">No cookies, no trackers</span>
+  © <span id="y"></span> Jaloliddin To'ychiboyev · Tashkent, Uzbekistan · <span style="opacity:.7">No cookies, no trackers</span> · <a href="/privacy.html" style="color:inherit;opacity:.85">Privacy</a>
 </footer>
 
 <script>
