@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jaloliddin To'ychiboyev | Research Portfolio</title>
+<meta name="description" content="Jaloliddin To'ychiboyev — interpretable machine learning for communication networks. Radio network optimization engineer and MSc student in AI & Machine Learning, Tashkent, Uzbekistan.">
+<meta name="author" content="Jaloliddin To'ychiboyev">
+<meta property="og:title" content="Jaloliddin To'ychiboyev — Research Portfolio">
+<meta property="og:description" content="Interpretable machine learning for communication networks.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⬡</text></svg>">
+<style>
+  :root{
+    --bg:#ffffff; --fg:#13161c; --muted:#5e6672; --soft:#8a929e;
+    --line:#e8eaee; --card:#ffffff; --chip:#f1f4f8;
+    --accent:#1f6feb; --accent-2:#17b3a3; --accent-ink:#0f4ea8;
+    --hero-1:#0f2748; --hero-2:#143d6b; --hero-3:#1f6feb;
+    --shadow:0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.06);
+    --maxw:1020px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0e1116; --fg:#e8ebf0; --muted:#9aa3b2; --soft:#6b7484;
+           --line:#20262f; --card:#141922; --chip:#1a212b;
+           --accent:#4c8dff; --accent-2:#2fd0bf; --accent-ink:#9cc2ff;
+           --hero-1:#0a1526; --hero-2:#0f2a4d; --hero-3:#1b4f8f;
+           --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 30px rgba(0,0,0,.35);}
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--fg);
+    font:16px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Inter,sans-serif;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline;text-underline-offset:3px}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  h2.sec{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink);
+    font-weight:700;margin:0 0 28px}
+
+  /* nav */
+  header.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);
+    backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid var(--line)}
+  .nav-in{max-width:var(--maxw);margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
+  .logo{font-weight:700;color:var(--fg);font-size:16px;letter-spacing:-.01em}
+  .logo span{color:var(--accent)}
+  nav.links{display:flex;gap:26px}
+  nav.links a{color:var(--muted);font-size:14.5px;font-weight:500}
+  nav.links a:hover{color:var(--fg);text-decoration:none}
+  .burger{display:none;font-size:22px;background:none;border:0;color:var(--fg);cursor:pointer}
+  @media(max-width:760px){
+    nav.links{position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;
+      gap:0;padding:8px 0;border-bottom:1px solid var(--line);display:none}
+    nav.links.open{display:flex}
+    nav.links a{padding:12px 24px}
+    .burger{display:block}
+  }
+
+  /* hero */
+  .hero{background:linear-gradient(135deg,var(--hero-1),var(--hero-2) 55%,var(--hero-3));
+    background-size:200% 200%;
+    animation:heroShift 18s ease-in-out infinite;
+    color:#eaf1fb;border-top:0;padding:72px 0 64px}
+  @keyframes heroShift{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+  }
+  @keyframes avatarFloat{
+    0%{transform:translateY(0)}
+    50%{transform:translateY(-8px)}
+    100%{transform:translateY(0)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .hero{animation:none}
+    .avatar{animation:none !important}
+  }
+  .hero .wrap{display:flex;gap:48px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+  .hero-text{flex:1 1 440px;min-width:300px}
+  .hero h1{font-size:40px;line-height:1.1;margin:0 0 10px;letter-spacing:-.02em}
+  .hero .tag{font-size:19px;color:#bcd2f0;margin:0 0 18px}
+  .hero .aff{font-size:15px;color:#9fb6da;margin:0 0 26px;line-height:1.7}
+  .hero .aff b{color:#dbe7f8;font-weight:600}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;
+    font-size:14.5px;font-weight:600;border:1px solid transparent;transition:.15s}
+  .btn-primary{background:#fff;color:#133a6b}
+  .btn-primary:hover{text-decoration:none;transform:translateY(-1px);box-shadow:0 8px 20px rgba(0,0,0,.25)}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#eaf1fb;border-color:rgba(255,255,255,.25)}
+  .btn-ghost:hover{text-decoration:none;background:rgba(255,255,255,.16)}
+  .avatar{flex:0 0 auto;width:188px;height:188px;border-radius:50%;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    display:flex;align-items:center;justify-content:center;color:#fff;font-size:62px;font-weight:700;
+    box-shadow:0 10px 40px rgba(0,0,0,.35);border:4px solid rgba(255,255,255,.18);overflow:hidden;
+    animation:avatarFloat 6s ease-in-out infinite;will-change:transform}
+  .avatar:hover{animation-play-state:paused}
+  .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:40px}
+  @media(max-width:760px){.about-grid{grid-template-columns:1fr;gap:24px}}
+  .about p{margin:0 0 16px;font-size:16.5px}
+  .interests{background:var(--chip);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+  .interests h3{margin:0 0 12px;font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+  .interests ul{margin:0;padding:0;list-style:none}
+  .interests li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:15px}
+  .interests li:last-child{border-bottom:0}
+  .interests li::before{content:"▹";color:var(--accent);margin-right:10px}
+
+  /* cards */
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  @media(max-width:760px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow)}
+  .card.wide{grid-column:1 / -1}
+  .card .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px}
+  .pill{font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--accent-ink);background:color-mix(in srgb,var(--accent) 12%,transparent);
+    padding:4px 10px;border-radius:999px}
+  .pill.ok{color:#0a7d50;background:rgba(16,170,105,.12)}
+  .date{font-size:13px;color:var(--soft);white-space:nowrap}
+  .card h3{margin:4px 0 2px;font-size:19px;letter-spacing:-.01em}
+  .venue{color:var(--muted);font-size:14px;font-style:italic;margin:0 0 10px}
+  .card p.desc{margin:0 0 12px;font-size:15px;color:var(--fg)}
+  .card ul.det{margin:0 0 14px;padding-left:18px}
+  .card ul.det li{font-size:14.5px;margin:4px 0;color:var(--muted)}
+  .stack{display:flex;flex-wrap:wrap;gap:7px;margin-top:4px}
+  .stack span{font-size:12.5px;background:var(--chip);color:var(--muted);border:1px solid var(--line);
+    padding:4px 10px;border-radius:7px;font-weight:500}
+
+  /* experience */
+  .exp{display:flex;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .exp:last-child{border-bottom:0}
+  .exp .when{flex:0 0 150px;font-size:13.5px;color:var(--soft);padding-top:2px}
+  .exp .role{font-weight:650;font-size:17px}
+  .exp .org{color:var(--accent);font-size:14.5px;margin:1px 0 8px}
+  .exp ul{margin:0;padding-left:18px}
+  .exp ul li{font-size:14.5px;color:var(--muted);margin:4px 0}
+  @media(max-width:620px){.exp{flex-direction:column;gap:4px}.exp .when{flex-basis:auto}}
+
+  /* education + skills */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  @media(max-width:760px){.two{grid-template-columns:1fr;gap:32px}}
+  .edu{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .edu:last-child{border-bottom:0}
+  .edu .yr{flex:0 0 96px;font-size:13px;color:var(--soft)}
+  .edu h4{margin:0;font-size:16px}
+  .edu p{margin:2px 0 0;font-size:14px;color:var(--muted)}
+  .skillcat{margin-bottom:16px}
+  .skillcat h4{margin:0 0 8px;font-size:13.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+  .certs{margin-top:8px}
+  .certs li{font-size:14.5px;color:var(--muted);margin:6px 0;list-style:none;padding-left:20px;position:relative}
+  .certs li::before{content:"✓";position:absolute;left:0;color:var(--accent-2);font-weight:700}
+  .certs ul{margin:0;padding:0}
+
+  /* contact */
+  .contact-intro{font-size:17px;max-width:620px;margin:0 0 24px}
+  .cgrid{display:flex;flex-wrap:wrap;gap:12px}
+  .cgrid a{display:inline-flex;align-items:center;gap:9px;padding:12px 18px;border:1px solid var(--line);
+    border-radius:12px;background:var(--card);color:var(--fg);font-size:14.5px;font-weight:500;box-shadow:var(--shadow)}
+  .cgrid a:hover{text-decoration:none;border-color:var(--accent);transform:translateY(-1px)}
+  footer.ft{padding:30px 0;color:var(--soft);font-size:13px;text-align:center;border-top:1px solid var(--line)}
+
+  .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+  .reveal.show{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-in">
+    <a href="#home" class="logo">Jaloliddin <span>To'ychiboyev</span></a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+    <nav class="links" id="nav">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="wrap">
+    <div class="hero-text">
+      <h1>Jaloliddin To'ychiboyev</h1>
+      <p class="tag">Interpretable machine learning for communication networks</p>
+      <p class="aff">
+        <b>RNPO Engineer</b>, ZTE Investment &nbsp;·&nbsp; Tashkent, Uzbekistan<br>
+        <b>MSc student</b>, AI &amp; Machine Learning, New Uzbekistan University
+      </p>
+      <div class="btns">
+        <!-- CV button will go live once cv.pdf is added to the repo root -->
+        <!-- <a class="btn btn-primary" href="/cv.pdf">📄 CV</a> -->
+        <a class="btn btn-primary" href="mailto:jaloliddintoychiboyev5@gmail.com">✉ Contact</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/jaloliddintoychiboyev/">LinkedIn</a>
+        <!-- <a class="btn btn-ghost" href="SCHOLAR_URL">Google Scholar</a>  (switch on after first paper) -->
+      </div>
+    </div>
+    <div class="avatar" id="avatar">
+      <img src="photo.webp" alt="Jaloliddin To'ychiboyev"
+           onerror="this.style.display='none';document.getElementById('avatar').textContent='JT'">
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <h2 class="sec reveal">About</h2>
+    <div class="about-grid">
+      <div>
+        <p class="reveal">
+          I'm a radio network optimization engineer at ZTE and an MSc student in Artificial
+          Intelligence and Machine Learning at New Uzbekistan University. I work on teaching
+          communication networks to predict and prevent their own performance problems —
+          using the data they already produce to catch failures before users ever feel them.
+        </p>
+        <p class="reveal">
+          My background is in telecommunications: I studied Telecommunication Technologies at
+          TUIT and now spend my days optimizing live radio networks. That field experience
+          shapes how I approach machine learning — I care about models an engineer can trust
+          and act on, not only accurate ones.
+        </p>
+      </div>
+      <div class="interests reveal">
+        <h3>Research interests</h3>
+        <ul>
+          <li>Interpretable ML for network performance</li>
+          <li>Applied ML on radio-network KPIs</li>
+          <li>Edge &amp; cloud systems for ML deployment</li>
+          <li>Self-managing, autonomous networks</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <h2 class="sec reveal">Research</h2>
+    <div class="grid">
+      <div class="card wide reveal">
+        <div class="top">
+          <span class="pill ok">Ongoing</span>
+          <span class="date">2026 – present</span>
+        </div>
+        <h3>Explainable ML for Cellular Network Degradation</h3>
+        <p class="venue">Independent research project with M. Sadikov (TUIT)</p>
+        <p class="desc">
+          A model that predicts, ten seconds ahead, when an LTE user's downlink throughput
+          will drop below 1&nbsp;Mbps — and explains which signal measurements drive each warning,
+          so the prediction is actionable for a network engineer.
+        </p>
+        <ul class="det">
+          <li>Public 4G dataset (~174,000 one-second records across two Irish networks)</li>
+          <li>Compared logistic regression, random forest, and XGBoost against a rule-based baseline using recording-split cross-validation (best ROC-AUC 0.83)</li>
+          <li>Feature-importance analysis linking predictions to cell load and interference; manuscript in preparation</li>
+        </ul>
+        <div class="stack"><span>Python</span><span>XGBoost</span><span>scikit-learn</span><span>SHAP</span><span>Pandas</span></div>
+      </div>
+
+      <div class="card reveal">
+        <div class="top">
+          <span class="pill">Diploma thesis</span>
+          <span class="date">2026</span>
+        </div>
+        <h3>Data Transmission &amp; Reception in 10G-PON</h3>
+        <p class="venue">Advised by A. O. Rakhimov (TUIT) · 90/100</p>
+        <p class="desc">
+          Modeled a 10G-PON passive optical network with a mathematical analysis of bandwidth
+          distribution and transmission delay, and a MATLAB simulation of upstream and
+          downstream transmission.
+        </p>
+        <div class="stack"><span>MATLAB</span><span>Optical Networks</span><span>PON</span></div>
+      </div>
+
+      <div class="card reveal">
+        <div class="top">
+          <span class="pill">Course project</span>
+          <span class="date">2026</span>
+        </div>
+        <h3>Cloud Deployment of AI Agents</h3>
+        <p class="venue">Cloud Computing (CS660), NewUU</p>
+        <p class="desc">
+          A study of where a tool-calling AI agent's control loop should run — serverless,
+          container, or virtual machine — comparing cost, latency, and recovery from failure.
+        </p>
+        <div class="stack"><span>Cloud</span><span>Serverless</span><span>Containers</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2 class="sec reveal">Projects</h2>
+    <div class="grid">
+      <div class="card reveal">
+        <div class="top">
+          <span class="pill ok">Live</span>
+          <span class="date">2024 – present</span>
+        </div>
+        <h3><a href="https://ieltstribe.uz">IELTS Tribe</a></h3>
+        <p class="venue">ieltstribe.uz — online IELTS-preparation platform</p>
+        <p class="desc">
+          I build and run the platform end to end, managing deployment and cost trade-offs.
+        </p>
+        <div class="stack"><span>Vercel</span><span>Supabase</span><span>GitHub</span></div>
+      </div>
+      <div class="card reveal">
+        <div class="top">
+          <span class="pill">Experiment</span>
+          <span class="date">2024 – present</span>
+        </div>
+        <h3>Personal ML &amp; networks work</h3>
+        <p class="venue">Side experiments bridging telecom data and ML</p>
+        <p class="desc">
+          Small studies applying machine learning to radio-network problems, informed by
+          day-to-day optimization work.
+        </p>
+        <div class="stack"><span>Python</span><span>Jupyter</span><span>Data analysis</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2 class="sec reveal">Experience</h2>
+
+    <div class="exp reveal">
+      <div class="when">Aug 2026 – present</div>
+      <div>
+        <div class="role">RNPO Engineer</div>
+        <div class="org">ZTE Investment — Customer: Uztelecom</div>
+        <ul>
+          <li>Day- and night-time network optimization: call-drop reduction, inter-layer and load balancing, TCP congestion handling, software upgrades, and KPI monitoring.</li>
+          <li>Configure 2G GSM sites, verify neighbor relations, and improve 2G performance; working knowledge of 5G.</li>
+          <li>Analyze coverage with the ZTE NGI tool and resolve issues in coordination with the customer.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp reveal">
+      <div class="when">Feb – Jun 2026</div>
+      <div>
+        <div class="role">RNPO Intern</div>
+        <div class="org">ZTE Investment</div>
+        <ul>
+          <li>Radio network planning &amp; optimization for 2G/3G/4G (Ucell, Uztelecom).</li>
+          <li>LTE/NR neighbor-cell optimization in Termiz and Navoi; integrated ~60 GSM sites for Uzmobile and ran cell clustering for Samarkand.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp reveal">
+      <div class="when">Jun – Jul 2025</div>
+      <div>
+        <div class="role">Telecommunications Intern</div>
+        <div class="org">Uztelecom — Gulistan</div>
+        <ul>
+          <li>Supported fibre-optic cable connections, network setup, and basic maintenance.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2 class="sec reveal">Education &amp; Skills</h2>
+    <div class="two">
+      <div class="reveal">
+        <div class="edu">
+          <div class="yr">2026 – 2027</div>
+          <div>
+            <h4>New Uzbekistan University</h4>
+            <p>M.Sc., Artificial Intelligence &amp; Machine Learning · full state grant</p>
+          </div>
+        </div>
+        <div class="edu">
+          <div class="yr">2022 – 2026</div>
+          <div>
+            <h4>Tashkent University of Information Technologies</h4>
+            <p>B.Sc., Telecommunication Technologies · GPA 4.48/5.0 · full state scholarship</p>
+          </div>
+        </div>
+
+        <div class="certs" style="margin-top:22px">
+          <h4 style="font-size:13.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin:0 0 10px">Certifications</h4>
+          <ul>
+            <li>Microsoft Azure AI Fundamentals</li>
+            <li>Google Data Analytics &amp; IT Automation with Python</li>
+            <li>Cisco CCNP Enterprise ENCOR (coursework)</li>
+            <li>Huawei HCIA-Datacom (exam scheduled)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="skillcat">
+          <h4>Programming</h4>
+          <div class="stack"><span>Python</span><span>Java / Spring Boot</span><span>C++</span><span>MATLAB</span><span>PostgreSQL</span></div>
+        </div>
+        <div class="skillcat">
+          <h4>Machine learning</h4>
+          <div class="stack"><span>scikit-learn</span><span>XGBoost</span><span>SHAP</span><span>Deep learning</span></div>
+        </div>
+        <div class="skillcat">
+          <h4>Networks</h4>
+          <div class="stack"><span>RNPO</span><span>KPI analysis</span><span>2G/3G/4G</span><span>basic 5G</span><span>ZTE NGI</span></div>
+        </div>
+        <div class="skillcat">
+          <h4>Tools</h4>
+          <div class="stack"><span>Git / GitHub</span><span>Vercel</span><span>Supabase</span><span>Linux</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2 class="sec reveal">Contact</h2>
+    <p class="contact-intro reveal">
+      I'm applying for PhD study in machine learning for communication and networked systems.
+      I'm glad to talk about research, collaboration, or the work on this page.
+    </p>
+    <div class="cgrid reveal">
+      <a href="mailto:jaloliddintoychiboyev5@gmail.com">✉ jaloliddintoychiboyev5@gmail.com</a>
+      <a href="https://www.linkedin.com/in/jaloliddintoychiboyev/">in LinkedIn</a>
+      <a href="https://t.me/Jaloliddlin">✈ Telegram</a>
+      <a href="tel:+998948521809">☎ +998 94 852 18 09</a>
+      <a href="https://ieltstribe.uz">ieltstribe.uz</a>
+    </div>
+  </div>
+</section>
+
+<footer class="ft">
+  © <span id="y"></span> Jaloliddin To'ychiboyev · Tashkent, Uzbekistan
+</footer>
+
+<script>
+  document.getElementById('y').textContent=new Date().getFullYear();
+  // close mobile menu on link tap
+  document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+  // reveal on scroll
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}})},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
