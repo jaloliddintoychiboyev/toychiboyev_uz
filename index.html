@@ -76,8 +76,8 @@
   a:hover{text-decoration:underline;text-underline-offset:3px}
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
   section{padding:64px 0;border-top:1px solid var(--line)}
-  h2.sec{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink);
-    font-weight:700;margin:0 0 28px}
+  h2.sec{font-size:22px;letter-spacing:.04em;text-transform:uppercase;color:var(--fg);
+    font-weight:800;margin:0 0 28px}
 
   /* nav */
   header.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);
@@ -85,8 +85,8 @@
   .nav-in{max-width:var(--maxw);margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
   .logo{font-weight:700;color:var(--fg);font-size:16px;letter-spacing:-.01em}
   .logo span{color:var(--accent)}
-  nav.links{display:flex;gap:26px}
-  nav.links a{color:var(--muted);font-size:14.5px;font-weight:500}
+  nav.links{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end}
+  nav.links a{color:var(--muted);font-size:14px;font-weight:500;white-space:nowrap}
   nav.links a:hover{color:var(--fg);text-decoration:none}
   .burger{display:none;font-size:22px;background:none;border:0;color:var(--fg);cursor:pointer}
   @media(max-width:760px){
@@ -192,6 +192,12 @@
   @media(max-width:760px){.cert-grid{grid-template-columns:1fr;gap:18px}}
   .stack a{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--accent) 45%,transparent);text-underline-offset:2px}
   .stack a:hover{color:var(--accent-ink);text-decoration-color:var(--accent)}
+  .lang-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:28px 40px}
+  @media(max-width:760px){.lang-grid{grid-template-columns:1fr;gap:20px}}
+  .lang h4{margin:0 0 6px;font-size:16px;color:var(--fg);font-weight:700;letter-spacing:-.005em}
+  .lang p{margin:0;color:var(--fg);font-size:15px}
+  .lang ul.ielts{list-style:none;padding:0;margin:10px 0 0}
+  .lang ul.ielts li{color:var(--muted);font-size:13.5px;padding:3px 0;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
   .certs{margin-top:8px}
   .certs li{font-size:14.5px;color:var(--muted);margin:6px 0;list-style:none;padding-left:20px;position:relative}
   .certs li::before{content:"✓";position:absolute;left:0;color:var(--accent-2);font-weight:700}
@@ -222,7 +228,9 @@
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
       <a href="#certifications">Certifications</a>
+      <a href="#languages">Languages</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -238,9 +246,8 @@
         <b>MSc student</b>, AI &amp; Machine Learning, New Uzbekistan University
       </p>
       <div class="btns">
-        <!-- CV button will go live once cv.pdf is added to the repo root -->
-        <!-- <a class="btn btn-primary" href="/cv.pdf">📄 CV</a> -->
-        <a class="btn btn-primary" href="mailto:jaloliddintoychiboyev5@gmail.com">✉ Contact</a>
+        <a class="btn btn-primary" href="/CV_Jaloliddin_Toychiboyev.docx" download>📄 CV</a>
+        <a class="btn btn-ghost" href="mailto:jaloliddintoychiboyev5@gmail.com">✉ Contact</a>
         <a class="btn btn-ghost" href="https://www.linkedin.com/in/jaloliddintoychiboyev/">LinkedIn</a>
         <!-- <a class="btn btn-ghost" href="SCHOLAR_URL">Google Scholar</a>  (switch on after first paper) -->
       </div>
@@ -423,45 +430,47 @@
 
 <section id="education">
   <div class="wrap">
-    <h2 class="sec reveal">Education &amp; Skills</h2>
-    <div class="two">
-      <div class="reveal">
-        <div class="edu">
-          <div class="yr">2026 – 2027</div>
-          <div>
-            <h4>New Uzbekistan University</h4>
-            <p>M.Sc., Artificial Intelligence &amp; Machine Learning · one-year program, 63 ECTS, taught in English · full state grant</p>
-            <p>Coursework: Algorithm Design Techniques, Artificial Intelligence, Machine Learning, Deep Learning, Mathematical Foundations of Machine Learning, a graduate CS elective, and a Master Project.</p>
-          </div>
+    <h2 class="sec reveal">Education</h2>
+    <div class="reveal">
+      <div class="edu">
+        <div class="yr">2026 – 2027</div>
+        <div>
+          <h4>New Uzbekistan University</h4>
+          <p>M.Sc., Artificial Intelligence &amp; Machine Learning · one-year program, 63 ECTS, taught in English · full state grant</p>
+          <p>Coursework: Algorithm Design Techniques, Artificial Intelligence, Machine Learning, Deep Learning, Mathematical Foundations of Machine Learning, a graduate CS elective, and a Master Project.</p>
         </div>
-        <div class="edu">
-          <div class="yr">2022 – 2026</div>
-          <div>
-            <h4>Tashkent University of Information Technologies</h4>
-            <p>B.Sc., Telecommunication Technologies · taught in English · GPA 4.48/5.0 · full state scholarship</p>
-            <p>Diploma thesis: <i>Data Transmission &amp; Reception in 10G-PON</i> — 90/100.</p>
-          </div>
-        </div>
-
       </div>
+      <div class="edu">
+        <div class="yr">2022 – 2026</div>
+        <div>
+          <h4>Tashkent University of Information Technologies</h4>
+          <p>B.Sc., Telecommunication Technologies · taught in English · GPA 4.48/5.0 · full state scholarship</p>
+          <p>Diploma thesis: <i>Data Transmission &amp; Reception in 10G-PON</i> — 90/100.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-      <div class="reveal">
-        <div class="skillcat">
-          <h4>Programming</h4>
-          <div class="stack"><span>Python</span><span>Java / Spring Boot</span><span>C++</span><span>MATLAB</span><span>PostgreSQL</span></div>
-        </div>
-        <div class="skillcat">
-          <h4>Machine learning</h4>
-          <div class="stack"><span>scikit-learn</span><span>XGBoost</span><span>SHAP</span><span>Deep learning</span></div>
-        </div>
-        <div class="skillcat">
-          <h4>Networks</h4>
-          <div class="stack"><span>RNPO</span><span>KPI analysis</span><span>2G/3G/4G</span><span>basic 5G</span><span>ZTE NGI</span></div>
-        </div>
-        <div class="skillcat">
-          <h4>Tools</h4>
-          <div class="stack"><span>Git / GitHub</span><span>Vercel</span><span>Supabase</span><span>Linux</span></div>
-        </div>
+<section id="skills">
+  <div class="wrap">
+    <h2 class="sec reveal">Skills</h2>
+    <div class="cert-grid reveal">
+      <div class="skillcat">
+        <h4>Programming</h4>
+        <div class="stack"><span>Python</span><span>Java / Spring Boot</span><span>C++</span><span>MATLAB</span><span>PostgreSQL</span></div>
+      </div>
+      <div class="skillcat">
+        <h4>Machine learning</h4>
+        <div class="stack"><span>scikit-learn</span><span>XGBoost</span><span>SHAP</span><span>Deep learning</span></div>
+      </div>
+      <div class="skillcat">
+        <h4>Networks</h4>
+        <div class="stack"><span>RNPO</span><span>KPI analysis</span><span>2G/3G/4G</span><span>basic 5G</span><span>ZTE NGI</span></div>
+      </div>
+      <div class="skillcat">
+        <h4>Tools</h4>
+        <div class="stack"><span>Git / GitHub</span><span>Vercel</span><span>Supabase</span><span>Linux</span></div>
       </div>
     </div>
   </div>
@@ -498,9 +507,6 @@
         <div class="stack">
           <span>IBM Machine Learning with Python</span>
           <span>IBM Introduction to Artificial Intelligence</span>
-          <span>IBM AI Developer · in progress · 8 / 10</span>
-          <span>IBM AI Engineering · in progress</span>
-          <span>Deep Learning Specialization · in progress</span>
           <span>5 Million AI Leaders — Uzbekistan initiative</span>
         </div>
       </div>
@@ -514,25 +520,38 @@
       </div>
 
       <div class="skillcat">
-        <h4>Security</h4>
-        <div class="stack">
-          <span>Google Cybersecurity Professional Certificate · in progress · 4 / 9</span>
-        </div>
-      </div>
-
-      <div class="skillcat">
         <h4>Industry Training</h4>
         <div class="stack">
           <span>ZTE — Power of a New Generation</span>
         </div>
       </div>
 
-      <div class="skillcat">
-        <h4>Language</h4>
-        <div class="stack">
-          <span>IELTS Academic — Band 7.0</span>
-          <span>IELTS Academic — Band 8.0</span>
-        </div>
+    </div>
+  </div>
+</section>
+
+<section id="languages">
+  <div class="wrap">
+    <h2 class="sec reveal">Languages</h2>
+    <div class="lang-grid reveal">
+
+      <div class="lang">
+        <h4>English</h4>
+        <p><b>IELTS Academic</b> — Band 8.0 overall · CEFR C1</p>
+        <ul class="ielts">
+          <li><b>31 Jan 2026</b> — L 8.5 · R 8.5 · W 7.5 · S 6.5 · <b>Overall 8.0</b></li>
+          <li><b>26 Oct 2024</b> — L 8.0 · R 7.5 · W 6.5 · S 5.5 · <b>Overall 7.0</b></li>
+        </ul>
+      </div>
+
+      <div class="lang">
+        <h4>Uzbek</h4>
+        <p>Native speaker.</p>
+      </div>
+
+      <div class="lang">
+        <h4>Russian</h4>
+        <p>Working knowledge — Duolingo Russian course completed.</p>
       </div>
 
     </div>
@@ -547,7 +566,6 @@
       <a href="https://www.linkedin.com/in/jaloliddintoychiboyev/">in LinkedIn</a>
       <a href="https://t.me/Jaloliddlin">✈ Telegram</a>
       <a href="tel:+998948521809">☎ +998 94 852 18 09</a>
-      <a href="https://ieltstribe.uz">ieltstribe.uz</a>
     </div>
   </div>
 </section>
